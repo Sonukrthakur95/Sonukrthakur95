@@ -1,7 +1,5 @@
 - 👋 Hi, I’m @Sonukrthakur95
-- 👀 I’m interested in coding and working big projects.
-- 🌱 I’m currently learning Python,Mysql
-- 💞️ I’m looking to collaborate on coding so, i enhance my skills
+- 👀 IT Recruiter | Specializing in software engineering, product & tech leadership roles. Passionate about matching great people with great opportunities.
 - 📫 How to reach me @Sonukrthakur95
 
 <!---
